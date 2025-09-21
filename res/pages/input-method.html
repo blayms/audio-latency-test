@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+</head>
+
+<style>
+    body {
+        overflow: hidden;
+    }
+
+    .center-x {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    footer {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        color: rgba(0, 0, 0, 0.5);
+    }
+
+    .absolute-center {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+        color: #00ADB5;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    h2 {
+        color: #EEEEEE;
+    }
+
+    .interaction-block {
+        user-select: none;
+        -webkit-user-drag: none;
+        -khtml-user-drag: none;
+        -moz-user-drag: none;
+        -o-user-drag: none;
+        overflow: hidden;
+        text-align: center;
+    }
+
+    button {
+        background-color: #00ADB5;
+        border: 0;
+        border-radius: 12px;
+        font-weight: bold;
+        color: #EEEEEE;
+        font-size: 1.2rem;
+        padding: 20px;
+        width: 280px;
+        height: 100px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    button:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        background-color: #00cbd5;
+    }
+
+    button:active {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    #main-block {
+        background-color: red;
+        width: 500px;
+        height: 500px;
+        display: none;
+        margin-top: 25%;
+    }
+</style>
+
+<body>
+    <h1 class="center-x interaction-block" id="header">Input Method</h1>
+    <h2 class="center-x interaction-block" id="countdown-text" style="display: none;">Starting in 3 seconds...</h2>
+    <p class="center-x interaction-block" id="instructions">Press any key every time you hear the clap</p>
+    <div id="start-block" class="absolute-center">
+        <button id="start-button">Start</button>
+    </div>
+
+    <div id="main-block" class="absolute-center">
+    </div>
+
+    <div id="results" style="flex-direction: column; display: none;" class="interaction-block">
+        <h1 class="center-x interaction-block">Results</h1>
+        <h2 class="center-x interaction-block" id="results-desc">
+            Lowest (#5): 100ms<br>
+            Highest (#1): 1000ms<br>
+            Avg. Time: 500ms
+        </h2>
+    </div>
+
+    <footer id="footer-element" class="center-x interaction-block">
+        <p>Stopping requires you to close the panel...</p>
+    </footer>
+    <audio id="clap" src="../audio/clap.wav" preload="auto">
+        <script src="input-method.js"></script>
+</body>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:url" content="https://blayms.github.io/about-me/" />
+    <meta property="og:description" content="Website for testing audio latency on wireless audio devices" />
+    <meta property="og:image" content="https://file.garden/Z-1IetWhPAglb4Fv/blayms_full.png" />
+    <meta property="og:title" content="Audio Latency Test" />
+    <meta property="og:type" content="website" />
+    <title>Audio Latency Test</title>
+    <link rel="shortcut icon" type="image/png" href="res/ico/icon.ico" />
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<body>
+    <div class="center-x interaction-block">
+        <div>
+            <h1>Audio Latency Test by <a href="https://blayms.github.io/about-me/">Blayms</a></h1>
+            <p class="subtitle">Measure latency in wireless audio devices</p>
+        </div>
+    </div>
+
+    <div id="button-container">
+        <button class="button-container-element" id="btn1">Input Method</button>
+        <button class="button-container-element" id="btn2">Automatic</button>
+    </div>
+
+    <div class="info-box interaction-block">
+        <h2>Why and how to use this website</h2>
+        <p class="instructions">
+            This website helps you measure audio latency in wireless devices.
+        </p>
+        <p class="instructions">
+            <b>Input Method</b> involves you pressing any button on beat, which could be inacurate, unless if the
+            instructions
+            are precisly followed.
+            Thus, it could produce pretty accurate results if every thing is done right
+        </p>
+        <p class="instructions">
+            <b>Automatic</b> on the other end, makes screen blink on beat, which won't produce any calculations at all,
+            but it is useful, because the first method may be distracting
+        </p>
+    </div>
+
+    <div class="content-box" id="content-box">
+        <iframe id="iframeContent" src="res/pages/input-method.html"
+            style="width: 100%; height: 100%; border: none;"></iframe>
+        <button id="content-box-exit">Close</button>
+    </div>
+
+    <footer class="interaction-block">
+        <p id="footer-text"></p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
